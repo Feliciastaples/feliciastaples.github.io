@@ -1,47 +1,272 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IAM &amp; Cybersecurity Portfolio</title>
+
+    <title>Felicia Staples | Cybersecurity & Systems</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 </head>
+
 <body>
 
-    <h1>IAM &amp; Cybersecurity Portfolio</h1>
+    <header class="navbar">
+        <a href="#" class="logo">
+            <i data-lucide="fingerprint"></i>
+            FS
+        </a>
 
-    <h2>About Me</h2>
-    <p>
-        SaaS technical support specialist (5+ years) and Salesforce-certified administrator, transitioning into
-        identity and access management. Hands-on in Okta and Linux.
-    </p>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-    <p><a href="https://www.linkedin.com/in/felicia-s-0881a9205">LinkedIn</a></p>
+    <main class="container">
 
-    <h2>Certifications</h2>
-    <ul>
-        <li>Salesforce Certified Platform Administrator II, March 2026</li>
-        <li>Salesforce Certified Platform Foundations, May 2023</li>
-        <li>Salesforce Certified Platform Administrator, September 2022</li>
-    </ul>
+        <section class="hero" id="about">
 
-    <h2>Completed Projects</h2>
-    <ul>
-        <li>
-            <a href="https://github.com/Feliciastaples/okta-bulk-import">Okta Labs: Bulk Import, Groups, Salesforce SSO, User Lifecycle, and Group Rules</a>:
-            imported users from CSV, organized them into department groups,
-            configured SAML SSO to Salesforce with group-based access,
-            walked a user through joiner, mover, and leaver (including
-            tracing leftover access in the System Log), and automated group
-            membership and app access from the department attribute with
-            group rules
-        </li>
-    </ul>
+            <span class="eyebrow">
+                CYBERSECURITY & SYSTEMS
+            </span>
 
-    <h2>Planned Projects</h2>
-    <ul>
-        <li>Microsoft Entra ID tenant setup and conditional access</li>
-        <li>Linux administration labs</li>
-    </ul>
+            <h1>Felicia Staples<span>.</span></h1>
+
+            <h2>Identity. Infrastructure. Security.</h2>
+
+            <p>
+                Technical support professional with 5+ years
+                of experience, building hands-on expertise in
+                identity security, Linux systems and
+                cybersecurity investigations.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn primary">
+                    Explore Projects ↗
+                </a>
+
+                <a href="https://github.com/Feliciastaples"
+                   class="btn secondary">
+                    GitHub
+                </a>
+
+                <a href="https://linkedin.com/in/felicia-s-0881a9205"
+                   class="btn secondary">
+                    LinkedIn
+                </a>
+            </div>
+
+        </section>
+
+        <section class="stats" aria-label="Professional highlights">
+
+            <article class="stat">
+                <h3>5+</h3>
+                <p>Years of Experience</p>
+            </article>
+
+            <article class="stat">
+                <h3>3</h3>
+                <p>Salesforce Certifications</p>
+            </article>
+
+            <article class="stat">
+                <h3>5</h3>
+                <p>Completed Okta Labs</p>
+            </article>
+
+        </section>
+
+        <section class="section" id="projects">
+
+            <span class="section-label">01 / PORTFOLIO</span>
+
+            <h2>Featured Project</h2>
+
+            <article class="project-card">
+
+                <div class="architecture">
+
+                    <div class="architecture-node">
+                        <i data-lucide="user-round"></i>
+                        <span>User Identity</span>
+                    </div>
+
+                    <i data-lucide="arrow-right"
+                       class="connector"></i>
+
+                    <div class="architecture-node highlighted">
+                        <strong>Okta</strong>
+                        <small>SSO · Group Rules · JML</small>
+                    </div>
+
+                    <i data-lucide="arrow-right"
+                       class="connector"></i>
+
+                    <div class="architecture-node">
+                        <i data-lucide="cloud"></i>
+                        <span>Salesforce</span>
+                    </div>
+
+                </div>
+
+                <div class="tags">
+                    <span class="status completed">Completed</span>
+                    <span>IAM</span>
+                    <span>5 Technical Labs</span>
+                </div>
+
+                <h3>Enterprise Identity & Access Management</h3>
+
+                <p>
+                    Configured an Okta identity environment
+                    demonstrating bulk user provisioning,
+                    department groups, SAML SSO to Salesforce,
+                    joiner-mover-leaver lifecycle management
+                    and automated group membership.
+                </p>
+
+                <div class="tags">
+                    <span>Okta</span>
+                    <span>SAML 2.0</span>
+                    <span>RBAC</span>
+                    <span>JML</span>
+                    <span>Group Rules</span>
+                    <span>System Logs</span>
+                </div>
+
+                <a class="btn secondary"
+                   href="https://github.com/Feliciastaples/okta-bulk-import">
+                    View GitHub Repository ↗
+                </a>
+
+            </article>
+
+        </section>
+
+        <section class="section" id="expertise">
+
+            <span class="section-label">02 / EXPERTISE</span>
+            <h2>Technical Focus Areas</h2>
+
+            <div class="focus-grid">
+
+                <article class="focus-card">
+                    <i data-lucide="shield-check"></i>
+                    <h3>Identity & Access</h3>
+                    <p>Okta · SSO · RBAC · Lifecycle</p>
+                    <span class="progress">Active Focus</span>
+                </article>
+
+                <article class="focus-card">
+                    <i data-lucide="terminal"></i>
+                    <h3>Linux Systems</h3>
+                    <p>RHEL · Bash · System Administration</p>
+                    <span class="progress">In Progress</span>
+                </article>
+
+                <article class="focus-card">
+                    <i data-lucide="activity"></i>
+                    <h3>Security Operations</h3>
+                    <p>SIEM · Log Analysis · Incident Response</p>
+                    <span class="progress">Planned</span>
+                </article>
+
+                <article class="focus-card">
+                    <i data-lucide="fingerprint"></i>
+                    <h3>Digital Forensics</h3>
+                    <p>Digital Evidence · DFIR · Investigations</p>
+                    <span class="progress">Future Focus</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="section" id="certifications">
+
+            <span class="section-label">03 / CREDENTIALS</span>
+            <h2>Certifications</h2>
+
+            <article class="certification">
+                <i data-lucide="award"></i>
+                <div>
+                    <h3>Salesforce Certified Platform Administrator II</h3>
+                    <p>March 2026</p>
+                </div>
+            </article>
+
+            <article class="certification">
+                <i data-lucide="award"></i>
+                <div>
+                    <h3>Salesforce Certified Platform Administrator</h3>
+                    <p>September 2022</p>
+                </div>
+            </article>
+
+            <article class="certification">
+                <i data-lucide="award"></i>
+                <div>
+                    <h3>Salesforce Certified Platform Foundations</h3>
+                    <p>May 2023</p>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="section contact" id="contact">
+
+            <span class="section-label">04 / CONNECT</span>
+            <h2>Let's Connect</h2>
+
+            <p>
+                Interested in cybersecurity, identity management,
+                Linux systems and digital investigations.
+            </p>
+
+            <div class="buttons">
+                <a class="btn primary"
+                   href="https://linkedin.com/in/felicia-s-0881a9205">
+                    Connect on LinkedIn
+                </a>
+                <a class="btn secondary"
+                   href="https://github.com/Feliciastaples">
+                    Explore GitHub
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <a href="#" class="logo footer-logo">
+            <i data-lucide="fingerprint"></i>
+            FS
+        </a>
+
+        <p>Investigate. Analyze. Secure.</p>
+        <small>© 2026 Felicia Staples</small>
+
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (window.lucide) {
+                window.lucide.createIcons();
+            }
+        });
+    </script>
 
 </body>
 </html>
