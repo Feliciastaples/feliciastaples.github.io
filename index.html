@@ -79,8 +79,8 @@
             </article>
 
             <article class="stat">
-                <h3>8</h3>
-                <p>Completed Okta Labs</p>
+                <h3>9</h3>
+                <p>Completed Labs</p>
             </article>
 
         </section>
@@ -89,104 +89,58 @@
 
             <span class="section-label">01 / PORTFOLIO</span>
 
-            <h2>Featured Project</h2>
+            <h2>Projects</h2>
 
-            <article class="project-card">
+            <div class="focus-grid">
 
-                <div class="architecture">
+                <article class="focus-card">
+                    <i data-lucide="shield-check"></i>
+                    <h3>Okta Identity &amp; Access Management</h3>
+                    <p>
+                        Eight labs: bulk user import, department groups,
+                        SAML SSO to Salesforce, joiner-mover-leaver,
+                        group rules, phishing-resistant MFA, delegated
+                        admin, and session policies.
+                    </p>
+                    <p>Okta · SAML 2.0 · MFA · RBAC · Group Rules</p>
+                    <span class="progress">Completed</span>
+                    <a class="btn secondary"
+                       href="https://github.com/Feliciastaples/okta-bulk-import">
+                        View Repository ↗
+                    </a>
+                </article>
 
-                    <div class="architecture-node">
-                        <i data-lucide="user-round"></i>
-                        <span>User Identity</span>
-                    </div>
+                <article class="focus-card">
+                    <i data-lucide="cloud"></i>
+                    <h3>Microsoft Entra ID</h3>
+                    <p>
+                        Rebuilding the Okta setup in Entra ID to compare
+                        the two platforms. Lab 1 covers bulk user
+                        creation from CSV and department groups. SSO,
+                        dynamic groups, Conditional Access, and delegated
+                        admin are next.
+                    </p>
+                    <p>Entra ID · Bulk Create · Groups · Conditional Access</p>
+                    <span class="progress">In Progress</span>
+                    <a class="btn secondary"
+                       href="https://github.com/Feliciastaples/entra-id-labs">
+                        View Repository ↗
+                    </a>
+                </article>
 
-                    <i data-lucide="arrow-right"
-                       class="connector"></i>
+                <article class="focus-card">
+                    <i data-lucide="terminal"></i>
+                    <h3>Linux Administration</h3>
+                    <p>
+                        Hands-on labs on users and permissions, sudo
+                        access, and log review, applying the same
+                        least-privilege ideas to a server.
+                    </p>
+                    <p>RHEL · Bash · Permissions · Logs</p>
+                    <span class="progress">Planned</span>
+                </article>
 
-                    <div class="architecture-node highlighted">
-                        <strong>Okta</strong>
-                        <small>SSO · MFA · Group Rules · JML · RBAC · Sessions</small>
-                    </div>
-
-                    <i data-lucide="arrow-right"
-                       class="connector"></i>
-
-                    <div class="architecture-node">
-                        <i data-lucide="cloud"></i>
-                        <span>Salesforce</span>
-                    </div>
-
-                </div>
-
-                <div class="tags">
-                    <span class="status completed">Completed</span>
-                    <span>IAM</span>
-                    <span>8 Technical Labs</span>
-                </div>
-
-                <h3>Enterprise Identity & Access Management</h3>
-
-                <p>
-                    Configured an Okta identity environment
-                    demonstrating bulk user provisioning,
-                    department groups, SAML SSO to Salesforce,
-                    joiner-mover-leaver lifecycle management,
-                    automated group membership and
-                    phishing-resistant multi-factor authentication.
-                </p>
-
-                <p>
-                    Implemented group-specific authenticator
-                    enrollment policies and application-level
-                    authentication requirements. Validated
-                    successful Okta FastPass authentication,
-                    MFA policy enforcement and Salesforce SSO
-                    through detailed System Log analysis.
-                </p>
-
-                <p>
-                    Built a delegated administration model using
-                    a custom admin role, a resource set and a
-                    group-based assignment, allowing a help desk
-                    user to reset passwords and unlock only Sales
-                    users. Validated the access boundaries by
-                    testing as the delegate and reviewed the
-                    activity through System Log events and the
-                    admin role assignments report.
-                </p>
-
-                <p>
-                    Configured a group-scoped global session
-                    policy that gives Sales users a 5-minute idle
-                    limit and a 30-minute session lifetime, while
-                    the default policy keeps its longer limits for
-                    everyone else. Tested it by signing in as a
-                    Sales user and confirming the idle session
-                    ended, and documented that the System Log
-                    records the sign-in but not the idle expiry.
-                </p>
-
-                <div class="tags">
-                    <span>Okta</span>
-                    <span>SAML 2.0</span>
-                    <span>RBAC</span>
-                    <span>Delegated Admin</span>
-                    <span>Least Privilege</span>
-                    <span>JML</span>
-                    <span>Group Rules</span>
-                    <span>MFA</span>
-                    <span>Okta FastPass</span>
-                    <span>Authentication Policies</span>
-                    <span>Session Policies</span>
-                    <span>System Logs</span>
-                </div>
-
-                <a class="btn secondary"
-                   href="https://github.com/Feliciastaples/okta-bulk-import">
-                    View GitHub Repository ↗
-                </a>
-
-            </article>
+            </div>
 
         </section>
 
@@ -200,7 +154,7 @@
                 <article class="focus-card">
                     <i data-lucide="shield-check"></i>
                     <h3>Identity & Access</h3>
-                    <p>Okta · SSO · MFA · RBAC · Lifecycle · Sessions</p>
+                    <p>Okta · Entra ID · SSO · MFA · RBAC · Lifecycle · Sessions</p>
                     <span class="progress">Active Focus</span>
                 </article>
 
